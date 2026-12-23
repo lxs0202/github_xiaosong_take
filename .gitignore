@@ -1,0 +1,12 @@
+.venv/
+.quarto/
+_site/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+private-data/
+drafts/
+social/
+/.quarto/
+**/*.quarto_ipynb

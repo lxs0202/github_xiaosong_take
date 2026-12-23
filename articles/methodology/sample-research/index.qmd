@@ -1,0 +1,21 @@
+---
+title: "Sample research article"
+lang: en
+status: sample
+---
+
+[简体中文](index-zh.qmd)
+
+This article demonstrates the publishing workflow. It contains no market data or findings.
+
+## Research question
+
+What information makes a research article reviewable before publication?
+
+## Method
+
+Document the sources, the analysis procedure, and any assumptions that affect interpretation. If the article contains charts or reported values, verify them against the analysis output before approving either language edition.
+
+## Limitations
+
+This example illustrates the editorial process. It does not evaluate a dataset or support an investment conclusion.

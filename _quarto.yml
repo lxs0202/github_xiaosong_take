@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - articles/**/index.qmd
+    - articles/**/index-zh.qmd
+
+website:
+  title: "Research Archive"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+lang: en
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+
+execute:
+  enabled: false
