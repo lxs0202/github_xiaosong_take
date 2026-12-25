@@ -18,6 +18,6 @@
 
 ## 待审文件
 
-- `review-zh.qmd`、`review-en.qmd`：中英文待审正文，均未接入站点首页及自动渲染入口。
+- `index-zh.qmd`、`index.qmd`：中英文发布候选，已接入审阅分支的站点首页和 Quarto 渲染流程，尚未合并或部署。
 - `analysis.py`、`monthly_streaks.py`：使用仓库根目录 `data/market/` 中的本地输入。原始 CSV 未复制到本目录。
 - `editorial.css`、`figures/`：正文样式和两张衍生图。图表可纳入审阅提交；文章仍须经人工审阅后发布。

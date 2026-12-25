@@ -2,7 +2,7 @@
 title: "Patterns in U.S. Stock Market Data (1)"
 subtitle: "Thirty years of the Nasdaq-100 and S&P 500: Where did the long-run edge come from, and can it help predict what comes next?"
 lang: en
-status: draft
+status: approved
 format:
   html:
     toc: true

@@ -2,7 +2,7 @@
 title: "美股中的数据规律(1)"
 subtitle: "纳指与标普的三十年对照：长期优势从哪来，短期涨跌能预测吗？"
 lang: zh-CN
-status: draft
+status: approved
 format:
   html:
     toc: true
