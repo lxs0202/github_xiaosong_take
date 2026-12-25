@@ -1,0 +1,121 @@
+---
+title: "Patterns in U.S. Stock Market Data (1)"
+subtitle: "Thirty years of the Nasdaq-100 and S&P 500: Where did the long-run edge come from, and can it help predict what comes next?"
+lang: en
+status: approved
+format:
+  html:
+    toc: true
+    toc-title: "Contents"
+    toc-depth: 2
+    css: editorial.css
+execute:
+  enabled: false
+---
+
+The Nasdaq-100 beat the S&P 500 over the past thirty years. What stands out on the chart, though, isn't a steady lead. It's the handful of years when the gap suddenly widened. When the market turned, the Nasdaq-100 sometimes fell much further. That's worth looking at before asking a harder question: Can knowing whether the Fed is raising or cutting rates, or whether the market has already fallen for two months, help us predict what comes next?
+
+The main sample covers **1996–2025** and uses U.S.-dollar price indexes, excluding dividends. The chart separately shows year-to-date returns through December 23, 2026; those figures are not included in the full-year statistics.
+
+::: {.editorial-summary}
+**The short version.** The Nasdaq-100's biggest gains relative to the S&P 500 were concentrated in a handful of years, and its deepest drawdown was worse. Up years outnumbered down years in both net hiking and net cutting years. After two months of losses of at least 1% each, both indexes rose more often than they fell in month three, but the improvement over their usual rates differed.
+:::
+
+## What's actually in each index?
+
+Here, “Nasdaq” means the **Nasdaq-100 (NDX)**, not the Nasdaq Composite. Launched on January 31, 1985, the Nasdaq-100 uses modified market-capitalization weighting and selects large nonfinancial companies listed on Nasdaq. Eligible non-U.S. companies can be included. Technology carries a large weight, but the index also holds consumer, health care, and industrial companies.
+
+The **S&P 500 (SPX)** represents about 500 large U.S. companies. It is weighted by float-adjusted market capitalization and is not simply a ranking of the 500 largest stocks. It covers information technology, financials, health care, consumer discretionary, communication services, industrials, consumer staples, energy, utilities, real estate, and materials. The two indexes can hold the same large technology companies at different weights; the S&P 500 also includes financials. Holdings and weights change, so today's composition cannot explain every move thirty years ago.
+
+| Index | Examples of U.S.-listed ETFs | Examples of mainland China-listed ETFs |
+|---|---|---|
+| Nasdaq-100 | Invesco [QQQ](https://www.invesco.com/qqq-etf/en/home.html), [QQQM](https://www.invesco.com/us/financial-products/etfs/product-detail?productId=ETF-QQQM) | Guotai [513100](https://fundf10.eastmoney.com/jbgk_513100.html), GF [159941](https://fundf10.eastmoney.com/jbgk_159941.html) |
+| S&P 500 | State Street [SPY](https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy), Vanguard [VOO](https://investor.vanguard.com/investment-products/etfs/profile/voo), iShares [IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) | Bosera [513500](https://fundf10.eastmoney.com/jbgk_513500.html), Guotai [159612](https://fundf10.eastmoney.com/jbgk_159612.html) |
+
+These are product examples, not substitutes for actual fund returns. Funds that track the same index may also use different performance benchmarks. Bosera's published materials for 513500, for example, list a currency-adjusted, renminbi-denominated S&P 500 net total return benchmark, not the U.S.-dollar price index used here.
+
+## Observation 1: Where did the Nasdaq-100's long-run lead come from?
+
+::: {.chart-scroll role="region" aria-label="Annual returns chart, horizontally scrollable" tabindex="0"}
+![Figure 1. Annual price returns for both indexes. The shaded area shows 2026 year-to-date returns through December 23, not a full calendar year.](figures/annual-returns-2026-ytd.svg)
+:::
+
+| 1996–2025 | Nasdaq-100 | S&P 500 |
+|---|---:|---:|
+| Compound annual growth rate | 13.43% | 8.36% |
+| Arithmetic mean annual return | 18.53% | 9.90% |
+| Up / down years | 24 / 6 | 22 / 8 |
+| Best year | 1999: +101.95% | 1997: +31.01% |
+| Worst year | 2008: −41.89% | 2008: −38.49% |
+| Maximum drawdown at year-end observations | −73.45% | Approximately −39.92% |
+
+The annualized gap was **5.07 percentage points**. That does not mean the Nasdaq-100 earned five extra points every year. It beat the S&P 500 in 20 of the 30 years, but led by more than 10 percentage points in nine and lagged by more than 10 points in five. Its biggest lead came in 1999, immediately before three consecutive years of heavy underperformance.
+
+Those years tell a better story together. In 1998–1999, the Nasdaq-100 gained **274.23%** cumulatively, against **50.91%** for the S&P 500. Over the next three years, it lost **73.45%** while the S&P 500 lost approximately **39.92%**. Someone holding from year-end 1997 through year-end 2002 would have lost **0.66%** on the Nasdaq-100 or **9.34%** on the S&P 500. The Nasdaq-100 still came out ahead in relative terms. Neither index made money over that stretch.
+
+The dot-com era was not the only period of divergence. Housing and credit markets were already under pressure in 2007; the Nasdaq-100's exclusion of financials offers one possible explanation for its relative lead that year, but cannot by itself explain the 2009 rebound. In 2020, changes in work and consumption coincided with monetary easing and strength in some technology growth stocks. In 2022, inflation and Fed tightening formed the backdrop to a deeper Nasdaq-100 decline. Tech stocks rebounded in 2023, when demand for generative AI also began to show up in some companies' results. These are useful clues, not a quantitative attribution. That would require historical weights and constituent-level returns.
+
+### Which years opened the widest gaps?
+
+| Nasdaq-100 return minus S&P 500 return | Years and gaps in percentage points |
+|---|---|
+| Led by more than 10 points | 1996 (+22.28), 1998 (+58.64), 1999 (+82.81), 2003 (+21.85), 2007 (+15.14), 2009 (+30.08), 2017 (+12.10), 2020 (+31.32), 2023 (+29.57) |
+| Lagged by more than 10 points | 1997 (−10.38), 2000 (−27.00), 2001 (−19.61), 2002 (−14.22), 2022 (−13.52) |
+
+One easily overlooked year is 1997: the Nasdaq-100 gained **20.63%** and still lagged badly because the S&P 500 gained **31.01%**. The reverse is just as possible: losing less than the other index counts as outperformance. Growing your capital and beating a benchmark are different tests.
+
+The same distinction matters for drawdowns. The table measures the drop from a year-end peak to a later year-end trough. It does not show the worst intrayear loss. The Nasdaq-100's worst single year was 2008, yet its deepest year-end drawdown ran from the end of 1999 to the end of 2002. A decline that lasts years can be harder to sit through than one especially bad year.
+
+The largest annual leads came in 1998, 1999, 2009, 2020, and 2023, each roughly 30 percentage points or more. The other side of that long-run lead is concentration: when technology stocks come under broad pressure, the Nasdaq-100 has less exposure to other sectors to soften the blow. It fell further than the S&P 500 in the dot-com bust and in 2022. Sector concentration helps explain why, but it does not explain every sell-off or mean that the Nasdaq-100 always falls further.
+
+## Observation 2: Can we tell in advance which way the indexes will move?
+
+Long-run returns tell us which index ran faster, not whether it will fall next year. The Fed is a natural place to look. Do rate increases and cuts separate up years from down years?
+
+The comparison uses the change in the federal funds target rate from the previous year-end to the current year-end, taking the midpoint where the Fed publishes a target range.
+
+| Net rate direction | Years | Nasdaq-100 mean return / up years | S&P 500 mean return / up years |
+|---|---:|---:|---:|
+| Increased | 12 | +14.23% / 9 | +7.72% / 8 |
+| Decreased | 11 | +19.38% / 8 | +7.89% / 8 |
+| Unchanged | 7 | +24.55% / 7 | +16.79% / 6 |
+
+Average S&P 500 returns were nearly the same in net hiking and net cutting years. The Nasdaq-100 had a higher average in cutting years, but both indexes fell during cuts in 2001, 2002, and 2008. The unchanged group had the highest averages, but all seven years ended with the target range at **0%–0.25%**. That is not evidence that holding rates steady at another level would yield the same result.
+
+The table describes what happened in the **same year**. A net rate move known only at year-end cannot predict a year that has already ended. Here's a test that uses information available at the time: if the Fed finished the year with a net hike and the Nasdaq-100 fell at least 10%, switch from the S&P 500 to the Nasdaq-100 starting the following year and hold it for one or two years. No need to guess the market bottom, but there are very few qualifying cases.
+
+| Signal year | Next year: Nasdaq-100 / S&P 500 | Next two years, cumulative: Nasdaq-100 / S&P 500 |
+|---|---:|---:|
+| 2000 | −32.65% / −13.04% | −57.97% / −33.36% |
+| 2022 | +53.81% / +24.23% | +92.07% / +53.19% |
+
+In 2000, a big drop did not mean the selling was done. After 2022, a similar setup was followed by a strong Nasdaq-100 rebound. Over the full sample, using the Nasdaq-100 decline as the trigger, the one- and two-year switching versions returned **8.21%** and **7.51%** annualized, both below the **8.36%** for holding the S&P 500 throughout.
+
+Starting the sample in 2003 skips the dot-com bust and raises those figures to **10.35%** and **10.41%**, above **9.33%** for the S&P 500 over the same period. But all of that relative gain comes from the same switch after 2022. The one-year and two-year windows overlap, so they are not independent confirmations. Using the S&P 500 decline as the trigger, the local data produce only one qualifying year at the 10% threshold: 2022. The S&P 500 lost approximately 9.85% in 2000, close enough to the threshold that the historical close still needs checking. **The data are too thin to turn this idea into a dependable switching rule.** The comparison uses index returns and excludes trading costs.
+
+### What happens after two consecutive down months?
+
+Take either index on its own. If it falls **at least 1% in each of two consecutive months**, how often does it rise in month three? The two indexes do not have to trigger at the same time.
+
+| 1996–2025 sample | Nasdaq-100: month three up | S&P 500: month three up |
+|---|---:|---:|
+| No crisis-year exclusions | 70.0% (28/40) | 65.6% (21/32) |
+| Excluding 2000–2002 and 2008 | 87.0% (20/23) | 71.4% (15/21) |
+| No prior-loss filter or crisis-year exclusions | 59.9% (212/354) | 63.8% (226/354) |
+
+Both indexes rose more often than they fell after the trigger. But the S&P 500 was already up in **63.8%** of months in the comparison set. The filter added only **1.8 percentage points** for the S&P 500, versus **10.1 points** for the Nasdaq-100. Since the trigger months may differ, those figures do not tell us which index is more likely to rebound after the same sell-off.
+
+Both rates rise when the specified crisis years are removed, but declines still occurred: **three** for the Nasdaq-100 and **six** for the S&P 500. The crisis years were identified after the fact, and the three-month windows can overlap. A positive third month also does not tell us whether the index recovered its previous losses. This table counts direction, not magnitude. A market that rises a little more often and occasionally falls much further is not necessarily a better trade.
+
+The next figure asks a different question. It shows the start and end, duration, and cumulative loss for each Nasdaq-100 streak of at least three consecutive down months over the sample. It uses no 1% threshold: each successive month-end close simply has to be lower. The table above measures how often the third month was up; the chart shows how long a decline lasted and how much the index lost when it kept falling.
+
+::: {.chart-scroll role="region" aria-label="Nasdaq-100 losing streak chart, horizontally scrollable" tabindex="0"}
+![Figure 2. Nasdaq-100 losing streaks of at least three months, with start and end dates, duration, and cumulative loss.](figures/ndx-monthly-losing-streaks.svg)
+:::
+
+## Data and sources
+
+- Annual returns use consecutive year-end closes. Maximum drawdown uses only year-end observations, not intrayear lows. The local S&P 500 data lack the December 31, 1999 close, so the annual analysis provisionally uses December 30. The 1999 and 2000 S&P 500 returns, related group statistics, and drawdown still need review. The 30-year compound return uses only the first and last observations and is unaffected by this gap.
+- The main monthly table excludes windows that use the missing observation for either index. The crisis-exclusion calculation also removes any window with a return month in 2000–2002 or 2008, without joining months across gaps. See the [local source and verification notes](sources.md).
+- Index and sector information: [Nasdaq-100 overview](https://indexes.nasdaqomx.com/Index/Overview/NDX) and [State Street's SPY page with S&P 500 sector weights](https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy).
+- Policy and historical context: [Federal Reserve open market operations](https://www.federalreserve.gov/monetarypolicy/openmarket.htm), [historical archive](https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm), [NBER business cycle dates](https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions), [Federal Reserve History on the Great Recession](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath), [the Fed's June 2020 monetary policy report](https://www.federalreserve.gov/monetarypolicy/2020-06-mpr-summary.htm), and [NVIDIA's fiscal 2024 results](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024).

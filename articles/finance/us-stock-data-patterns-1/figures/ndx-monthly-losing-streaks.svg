@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 664" role="img" aria-labelledby="title desc">
+<title id="title">Nasdaq-100: losing streaks of at least 3 months</title>
+<desc id="desc">Chronological horizontal bars labeled with start month, end month, duration, and compounded price return.</desc>
+<rect width="930" height="664" fill="white"/>
+<g fill="#202830" font-family="Arial, sans-serif" font-size="14">
+<text x="24" y="35" font-size="24" font-weight="bold">Nasdaq-100: losing streaks of at least 3 months</text>
+<text x="24" y="62" >1996–2025 · Month-end USD price index · Excludes dividends</text>
+<text x="24" y="101" font-weight="bold">Start – end (YYYY-MM)</text>
+<text x="208" y="101" font-weight="bold">Months</text>
+<text x="270" y="101" font-weight="bold">Cumulative price return (%)</text>
+<path d="M270.00 110V558" stroke="#d2dbe2"/>
+<text x="270.00" y="580" text-anchor="middle">-50%</text>
+<path d="M367.00 110V558" stroke="#d2dbe2"/>
+<text x="367.00" y="580" text-anchor="middle">-40%</text>
+<path d="M464.00 110V558" stroke="#d2dbe2"/>
+<text x="464.00" y="580" text-anchor="middle">-30%</text>
+<path d="M561.00 110V558" stroke="#d2dbe2"/>
+<text x="561.00" y="580" text-anchor="middle">-20%</text>
+<path d="M658.00 110V558" stroke="#d2dbe2"/>
+<text x="658.00" y="580" text-anchor="middle">-10%</text>
+<path d="M755.00 110V558" stroke="#55606a"/>
+<text x="755.00" y="580" text-anchor="middle">0%</text>
+<text x="24" y="131" >2000-09 – 2000-12</text>
+<text x="234" y="131" text-anchor="middle">4</text>
+<rect x="342.06" y="116" width="412.94" height="22" fill="#9b481a"><title>2000-09 to 2000-12: 4 months, -42.57%</title></rect>
+<text x="769" y="131" >-42.57%</text>
+<text x="24" y="165" >2001-07 – 2001-09</text>
+<text x="234" y="165" text-anchor="middle">3</text>
+<rect x="404.24" y="150" width="350.76" height="22" fill="#27638e"><title>2001-07 to 2001-09: 3 months, -36.16%</title></rect>
+<text x="769" y="165" >-36.16%</text>
+<text x="24" y="199" >2001-12 – 2002-02</text>
+<text x="234" y="199" text-anchor="middle">3</text>
+<rect x="611.07" y="184" width="143.93" height="22" fill="#27638e"><title>2001-12 to 2002-02: 3 months, -14.84%</title></rect>
+<text x="769" y="199" >-14.84%</text>
+<text x="24" y="233" >2002-04 – 2002-09</text>
+<text x="234" y="233" text-anchor="middle">6</text>
+<rect x="340.85" y="218" width="414.15" height="22" fill="#6d347d"><title>2002-04 to 2002-09: 6 months, -42.70%</title></rect>
+<text x="769" y="233" >-42.70%</text>
+<text x="24" y="267" >2004-02 – 2004-04</text>
+<text x="234" y="267" text-anchor="middle">3</text>
+<rect x="698.66" y="252" width="56.34" height="22" fill="#27638e"><title>2004-02 to 2004-04: 3 months, -5.81%</title></rect>
+<text x="769" y="267" >-5.81%</text>
+<text x="24" y="301" >2005-01 – 2005-04</text>
+<text x="234" y="301" text-anchor="middle">4</text>
+<rect x="636.53" y="286" width="118.47" height="22" fill="#9b481a"><title>2005-01 to 2005-04: 4 months, -12.21%</title></rect>
+<text x="769" y="301" >-12.21%</text>
+<text x="24" y="335" >2006-04 – 2006-07</text>
+<text x="234" y="335" text-anchor="middle">4</text>
+<rect x="644.41" y="320" width="110.59" height="22" fill="#9b481a"><title>2006-04 to 2006-07: 4 months, -11.40%</title></rect>
+<text x="769" y="335" >-11.40%</text>
+<text x="24" y="369" >2007-11 – 2008-02</text>
+<text x="234" y="369" text-anchor="middle">4</text>
+<rect x="541.11" y="354" width="213.89" height="22" fill="#9b481a"><title>2007-11 to 2008-02: 4 months, -22.05%</title></rect>
+<text x="769" y="369" >-22.05%</text>
+<text x="24" y="403" >2008-09 – 2008-11</text>
+<text x="234" y="403" text-anchor="middle">3</text>
+<rect x="399.23" y="388" width="355.77" height="22" fill="#27638e"><title>2008-09 to 2008-11: 3 months, -36.68%</title></rect>
+<text x="769" y="403" >-36.68%</text>
+<text x="24" y="437" >2015-12 – 2016-02</text>
+<text x="234" y="437" text-anchor="middle">3</text>
+<rect x="658.64" y="422" width="96.36" height="22" fill="#27638e"><title>2015-12 to 2016-02: 3 months, -9.93%</title></rect>
+<text x="769" y="437" >-9.93%</text>
+<text x="24" y="471" >2018-09 – 2018-12</text>
+<text x="234" y="471" text-anchor="middle">4</text>
+<rect x="587.15" y="456" width="167.85" height="22" fill="#9b481a"><title>2018-09 to 2018-12: 4 months, -17.30%</title></rect>
+<text x="769" y="471" >-17.30%</text>
+<text x="24" y="505" >2022-04 – 2022-06</text>
+<text x="234" y="505" text-anchor="middle">3</text>
+<rect x="537.00" y="490" width="218.00" height="22" fill="#27638e"><title>2022-04 to 2022-06: 3 months, -22.47%</title></rect>
+<text x="769" y="505" >-22.47%</text>
+<text x="24" y="539" >2023-08 – 2023-10</text>
+<text x="234" y="539" text-anchor="middle">3</text>
+<rect x="672.07" y="524" width="82.93" height="22" fill="#27638e"><title>2023-08 to 2023-10: 3 months, -8.55%</title></rect>
+<text x="769" y="539" >-8.55%</text>
+<rect x="24" y="597" width="14" height="14" fill="#27638e"/>
+<text x="45" y="609" >3 months</text>
+<rect x="145" y="597" width="14" height="14" fill="#9b481a"/>
+<text x="166" y="609" >4 months</text>
+<rect x="266" y="597" width="14" height="14" fill="#6d347d"/>
+<text x="287" y="609" >5+ months</text>
+<text x="24" y="640" >A flat or rising month ends a streak. Longer streaks are not split into shorter ones.</text>
+</g></svg>

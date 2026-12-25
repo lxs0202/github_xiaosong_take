@@ -8,4 +8,4 @@ title: "首页"
 
 ## 最新研究
 
-- [QQQ年内涨幅：价格收益与总回报为什么不同？](articles/finance/qqq-ytd/index-zh.qmd)
+- [美股中的数据规律(1)](articles/finance/us-stock-data-patterns-1/index-zh.qmd) · [English](articles/finance/us-stock-data-patterns-1/index.qmd)
