@@ -1,0 +1,127 @@
+/* Local editorial layout for the Chinese research draft. */
+:root {
+  --ink: #17283a;
+  --muted: #4a5b6d;
+  --accent: #20536a;
+  --line: #d7e2e8;
+  --wash: #eff5f7;
+}
+
+body {
+  color: var(--ink);
+  background: #fff;
+  font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+main.content {
+  max-width: 46rem;
+  width: 100%;
+  min-width: 0;
+  padding-bottom: 4rem;
+}
+
+#title-block-header {
+  margin-bottom: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-top: 4px solid var(--accent);
+  border-radius: 0 0 .75rem .75rem;
+  background: var(--wash);
+}
+
+#title-block-header .title {
+  margin: 0;
+  font-size: clamp(1.85rem, 4vw, 2.85rem);
+  font-weight: 750;
+  line-height: 1.28;
+  letter-spacing: -.025em;
+}
+
+#title-block-header .subtitle {
+  margin: .75rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+main p { margin: 0 0 1.15rem; }
+main h2, main h3 { line-height: 1.45; }
+main h2 {
+  margin-top: 3rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+}
+main h3 {
+  margin-top: 1.9rem;
+  color: var(--accent);
+  font-size: 1.18rem;
+}
+
+main a { color: #155575; text-underline-offset: .18em; overflow-wrap: anywhere; }
+main strong { font-weight: 750; }
+#TOC { font-size: .88rem; line-height: 1.55; }
+
+.editorial-summary {
+  margin: 1.5rem 0 2rem;
+  padding: .9rem 1.15rem;
+  background: var(--wash);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: .25rem;
+}
+.editorial-summary p:last-child { margin-bottom: 0; }
+
+main table {
+  width: 100%;
+  margin: 1.25rem 0 1.8rem;
+  font-size: .9rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+main table thead th {
+  color: var(--ink);
+  background: #e8f0f3;
+  border-bottom: 2px solid #b6cbd4;
+}
+main table th, main table td {
+  padding: .65rem .6rem;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+main table tbody tr:nth-child(even) td { background: #f6f9fa; }
+
+main figure {
+  margin: 1.5rem 0 2rem;
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: #fff;
+}
+main figure img { max-width: 100%; height: auto; }
+main figcaption {
+  margin-top: .55rem;
+  font-size: .88rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.chart-scroll {
+  overflow-x: auto;
+  margin-bottom: 1.4rem;
+}
+.chart-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chart-scroll figure { min-width: 620px; margin-bottom: .3rem; }
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  main h2 { margin-top: 2.25rem; }
+  main table { font-size: .8rem; }
+  main table th, main table td { padding: .45rem .3rem; }
+}
+
+@media print {
+  main.content { max-width: none; }
+  main figure, main table { break-inside: avoid; }
+  .chart-scroll { overflow: visible; }
+  .chart-scroll figure { min-width: 0; }
+}
